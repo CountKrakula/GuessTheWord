@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GuessTheWord", "GuessTheWord\GuessTheWord.csproj", "{B7E825D2-1011-40EF-9B7F-F879B9073680}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B7E825D2-1011-40EF-9B7F-F879B9073680}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B7E825D2-1011-40EF-9B7F-F879B9073680}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B7E825D2-1011-40EF-9B7F-F879B9073680}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B7E825D2-1011-40EF-9B7F-F879B9073680}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {39F49E7F-77DC-4EA0-9F61-05B3C8DAAD86}
+	EndGlobalSection
+EndGlobal
